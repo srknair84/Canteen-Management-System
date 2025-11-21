@@ -1,0 +1,46 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="CanteenManagement.SiteMaster" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%: Page.Title %> - Canteen Management System</title>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+        <link href="Content/StyleSheet1.css" rel="stylesheet" type="text/css"/>
+    </asp:ContentPlaceHolder>
+    <style>
+        /* Include the responsive CSS here or link to external file */
+        /* Copy all the CSS from above here */
+    </style>
+</head>
+<body>
+    <form runat="server">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="container">
+                <ul class="nav-menu">
+                    <li><asp:HyperLink runat="server" NavigateUrl="~/Default.aspx">Dashboard</asp:HyperLink></li>
+                    <li><asp:HyperLink runat="server" NavigateUrl="~/AddUser.aspx">Add User</asp:HyperLink></li>
+                    <li><asp:HyperLink runat="server" NavigateUrl="~/ScanQR.aspx">Scan QR</asp:HyperLink></li>
+                    <li><asp:HyperLink runat="server" NavigateUrl="~/Reports.aspx">Reports</asp:HyperLink></li>
+                    <li><asp:HyperLink runat="server" NavigateUrl="~/UserManagement.aspx">Manage Users</asp:HyperLink></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="container">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </main>
+
+        <!-- Footer -->
+        <footer style="text-align: center; padding: 20px; margin-top: 40px; border-top: 1px solid #ddd;">
+            <div class="container">
+                <p>&copy; <%: DateTime.Now.Year %> - Canteen Management System</p>
+            </div>
+        </footer>
+    </form>
+</body>
+</html>
